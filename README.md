@@ -8,12 +8,12 @@
 
 Snag is a native Android media capture and post-processing studio built with Kotlin, Jetpack Compose, Media3, embedded `yt-dlp`, and bundled arm64 `FFmpeg`. Zero ads, zero tracking, zero cloud media uploads.
 
-## Download Latest Signed APK (`v2.0.0`)
+## Download Latest Signed APK (`v2.0.1`)
 
-- **Direct APK (`arm64-v8a`, Android 8.0+):** [snag-v2.0.0-arm64.apk](https://github.com/shamsburki/snag-releases/releases/latest/download/snag-v2.0.0-arm64.apk) (57 MB)
+- **Direct APK (`arm64-v8a`, Android 8.0+):** [snag-v2.0.1-arm64.apk](https://github.com/shamsburki/snag-releases/releases/latest/download/snag-v2.0.1-arm64.apk) (57 MB)
 - **Update Manifest:** [latest.json](https://github.com/shamsburki/snag-releases/releases/latest/download/latest.json)
 - **Checksums:** [SHA256SUMS.txt](https://github.com/shamsburki/snag-releases/releases/latest/download/SHA256SUMS.txt)
-- **Release APK SHA-256:** `1166e3242a8b50245a7e94bdc4400dfbb975a8244d7232b5a01c5bc71d0fd33c`
+- **Release APK SHA-256:** `3ed02454988d1203409dd9fc17a87e07db31709410014d1e7b0b6f377a651214`
 - **APK Signer Cert SHA-256:** `e4fe0c88fa170f23d7c0df7502e01d4044e7c310e1f503f312701d871140e205`
 
 ### Auto-Updates with Obtainium
@@ -34,7 +34,7 @@ Snag is a native Android media capture and post-processing studio built with Kot
 
 - **Snag Free ($0 forever):** 1080p MP4 capture, M4A audio, subtitles, Media3 player, Instagram login, and one-tap `yt-dlp` updates — with zero ads.
 - **Snag Pro:** Includes a **7-day free Studio trial** in-app (no card required). Unlock 4K/HDR, FLAC/WAV/320k MP3, FFmpeg Studio, Biometric Private Vault, playlists/carousels, 3x parallel downloads, and multi-site logins via [snag.modtech.uk/#pricing](https://snag.modtech.uk/#pricing).
-- **Founding Studio Offer:** First 200 buyers get **Lifetime Studio for $29.99 once** (reg. $44.99) with code `FOUNDER`.
+- **Founding Studio Offer:** First 200 buyers get **Lifetime Studio for $14.99 once** (reg. $22.49) with code `FOUNDER`.
 
 ## Legal & Policies
 - [Terms of Service](https://snag.modtech.uk/terms) · [Privacy Policy](https://snag.modtech.uk/privacy) · [14-Day Refund Policy](https://snag.modtech.uk/refunds)
