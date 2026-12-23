@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/shamsburki/snag-releases/main/assets/snag-icon-192.png" width="72" height="72" alt="Snag app icon" />
 </p>
 
-**Official Website:** [snag.modtech.uk](https://snag.modtech.uk) · **Studio:** [ModTech](https://modtech.uk) · **Support:** support@modtech.uk
+**Official Website:** [snag.modtech.uk](https://snag.modtech.uk) · **Free Browser Tools:** [tools.modtech.uk](https://tools.modtech.uk) · **Studio:** [ModTech](https://modtech.uk) · **Support:** support@modtech.uk
 
 Snag is a native Android media capture and post-processing studio built with Kotlin, Jetpack Compose, Media3, embedded `yt-dlp`, and bundled arm64 `FFmpeg`. Zero ads, zero tracking, zero cloud media uploads.
 
